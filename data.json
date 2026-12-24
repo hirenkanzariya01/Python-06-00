@@ -1,0 +1,212 @@
+[
+    {
+        "customer_id": 978,
+        "name": "Bob Wilson",
+        "transaction_date": "11\/06\/2023",
+        "amount": 868.602699,
+        "category": "C"
+    },
+    {
+        "customer_id": 374,
+        "name": "Bob Wilson",
+        "transaction_date": "02\/07\/2022",
+        "amount": 1154.050903,
+        "category": "B"
+    },
+    {
+        "customer_id": 393,
+        "name": "Bob Wilson",
+        "transaction_date": "26\/12\/2022",
+        "amount": 700.939063,
+        "category": "A"
+    },
+    {
+        "customer_id": 761,
+        "name": "Bob Wilson",
+        "transaction_date": "05\/06\/2023",
+        "amount": 1013.54596,
+        "category": "C"
+    },
+    {
+        "customer_id": 525,
+        "name": "Alice Brown",
+        "transaction_date": "27\/05\/2022",
+        "amount": 1098.273812,
+        "category": "C"
+    },
+    {
+        "customer_id": 645,
+        "name": "Alice Brown",
+        "transaction_date": "16\/12\/2023",
+        "amount": 1251.055859,
+        "category": "C"
+    },
+    {
+        "customer_id": 956,
+        "name": "Charlie Davis",
+        "transaction_date": "17\/01\/2022",
+        "amount": 1256.850184,
+        "category": "C"
+    },
+    {
+        "customer_id": 673,
+        "name": "John Smith",
+        "transaction_date": "05\/10\/2022",
+        "amount": 968.233326,
+        "category": "A"
+    },
+    {
+        "customer_id": 955,
+        "name": "Alice Brown",
+        "transaction_date": "02\/11\/2022",
+        "amount": 720.80216,
+        "category": "C"
+    },
+    {
+        "customer_id": 198,
+        "name": "John Smith",
+        "transaction_date": "14\/08\/2022",
+        "amount": 1290.466191,
+        "category": "A"
+    },
+    {
+        "customer_id": 33,
+        "name": "Charlie Davis",
+        "transaction_date": "24\/04\/2022",
+        "amount": 900.706773,
+        "category": "A"
+    },
+    {
+        "customer_id": 796,
+        "name": "John Smith",
+        "transaction_date": "04\/06\/2022",
+        "amount": 978.359492,
+        "category": "A"
+    },
+    {
+        "customer_id": 12,
+        "name": "Charlie Davis",
+        "transaction_date": "13\/05\/2023",
+        "amount": 867.255923,
+        "category": "B"
+    },
+    {
+        "customer_id": 155,
+        "name": "Charlie Davis",
+        "transaction_date": "22\/12\/2022",
+        "amount": 1244.566602,
+        "category": "A"
+    },
+    {
+        "customer_id": 453,
+        "name": "Alice Brown",
+        "transaction_date": "31\/03\/2023",
+        "amount": 1041.626417,
+        "category": "C"
+    },
+    {
+        "customer_id": 41,
+        "name": "Alice Brown",
+        "transaction_date": "31\/03\/2022",
+        "amount": 1195.029646,
+        "category": "C"
+    },
+    {
+        "customer_id": 999,
+        "name": "Alice Brown",
+        "transaction_date": "12\/03\/2023",
+        "amount": 1032.226891,
+        "category": "A"
+    },
+    {
+        "customer_id": 387,
+        "name": "Charlie Davis",
+        "transaction_date": "22\/09\/2023",
+        "amount": 859.3497,
+        "category": "B"
+    },
+    {
+        "customer_id": 780,
+        "name": "Bob Wilson",
+        "transaction_date": "21\/04\/2022",
+        "amount": 810.685752,
+        "category": "C"
+    },
+    {
+        "customer_id": 843,
+        "name": "Bob Wilson",
+        "transaction_date": "03\/08\/2023",
+        "amount": 1121.524301,
+        "category": "A"
+    },
+    {
+        "customer_id": 47,
+        "name": "John Smith",
+        "transaction_date": "29\/03\/2023",
+        "amount": 941.06728,
+        "category": "A"
+    },
+    {
+        "customer_id": 864,
+        "name": "Alice Brown",
+        "transaction_date": "30\/08\/2022",
+        "amount": 996.527468,
+        "category": "A"
+    },
+    {
+        "customer_id": 929,
+        "name": "Bob Wilson",
+        "transaction_date": "05\/05\/2023",
+        "amount": 737.474556,
+        "category": "B"
+    },
+    {
+        "customer_id": 892,
+        "name": "John Smith",
+        "transaction_date": "10\/05\/2022",
+        "amount": 857.02341,
+        "category": "A"
+    },
+    {
+        "customer_id": 634,
+        "name": "Charlie Davis",
+        "transaction_date": "12\/08\/2023",
+        "amount": 827.196433,
+        "category": "B"
+    },
+    {
+        "customer_id": 655,
+        "name": "John Smith",
+        "transaction_date": "25\/05\/2022",
+        "amount": 946.657362,
+        "category": "B"
+    },
+    {
+        "customer_id": 348,
+        "name": "Alice Brown",
+        "transaction_date": "23\/09\/2023",
+        "amount": 875.985166,
+        "category": "C"
+    },
+    {
+        "customer_id": 8,
+        "name": "Charlie Davis",
+        "transaction_date": "28\/10\/2023",
+        "amount": 1017.795834,
+        "category": "B"
+    },
+    {
+        "customer_id": 516,
+        "name": "Alice Brown",
+        "transaction_date": "19\/11\/2022",
+        "amount": 842.460081,
+        "category": "C"
+    },
+    {
+        "customer_id": 730,
+        "name": "Charlie Davis",
+        "transaction_date": "14\/03\/2022",
+        "amount": 896.15897,
+        "category": "B"
+    }
+]

@@ -1,0 +1,13 @@
+Brodcasting of array 
+Broadcasting is a powerful mechanism in NumPy that allows array operations between arrays of different shapes without copying data.
+In simple terms: Broadcasting allows you to automatically expand smaller arrays to match the shape of larger arrays during operations like addition, multiplication, etc.
+
+
+🧠 Why is Broadcasting Needed?**
+ When doing arithmetic on arrays, NumPy performs the operation element-wise. But what if the shapes don’t match?
+ Instead of throwing an error, broadcasting stretches the smaller array to fit the shape of the larger one — virtually (no memory copy!).
+
+📏 Types of Broadcasting
+ 1. Scalar Broadcasting
+ 2. Vector Broadcasting
+ 3. Matrix Broadcasting
