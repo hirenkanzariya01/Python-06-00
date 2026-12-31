@@ -65,3 +65,15 @@
 # ?  UUID Module
 # import uuid
 # print(uuid.uuid1())
+
+# import pandas as pd
+# import matplotlib.pyplot as plt 
+# df = pd.DataFrame(
+#     {
+#         "Name": ["Raju", "Vivek", "Dev", "Smit", "Krunal", "Rakesh"],
+#         "Gread": ["A", "A", "B", "C", "C", "A"],
+#         "Performance": ["Excellent", "Excellent", "Average", "Low", "Low", "Excellent"],
+#         "Marks": [92, 98, 70, 50, 60, 90],
+#     }
+# )
+ 
